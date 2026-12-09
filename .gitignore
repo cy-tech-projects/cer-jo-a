@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+*.exe
+a.out
+/exec
+/program
+
+# Editor / OS
+tempCodeRunnerFile.*
+.vscode/
+.DS_Store
